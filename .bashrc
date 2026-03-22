@@ -16,4 +16,5 @@ C_GREEN='\[\033[1;32m\]'
 C_VENV='\[\033[33m\]'
 C_RESET='\[\033[0m\]'
 
-export PS1="${C_YELLOW}┌─ ${C_SOFT_P}⚞ ${C_PINK}UwU ${C_SOFT_P}⚟ ${C_VENV}\$(get_venv_inf>
+
+export PS1="${C_YELLOW}┌─ ${C_SOFT_P}⚞ ${C_PINK}UwU ${C_SOFT_P}⚟ ${C_VENV}\$(get_venv_info)\n${C_YELLOW}├─╼ ${C_GREEN}[\!(\#)|\A:\u@\w]\n${C_YELLOW}└─╼ ${C_RESET}"
